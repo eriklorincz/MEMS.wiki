@@ -15,6 +15,11 @@
 * Jumper kábelek
 * HDMI kábel
 
+# Bekötés
+* Pin 12  LED
+* Pin 13 Contact Out
+* Pin 15 Contact In
+
 # A folyamat:
 Hosszú gondolkodás után fogalmazódott meg, hogy mi is legyen az elkészítendő feladat. Ezután be kellett szerezni a nem rendelkezésre álló alkatrészeket: kamera, két mikrofon, mátrix keypad, RFID reader, 3.5 inches kijelző, jumper kábelek.
 Miután ezek megérkeztek, megkezdődhetett a fejlesztés.
@@ -452,13 +457,17 @@ GPIO.output(12, GPIO.LOW)
 GPIO.cleanup()
 ```
 
-#Felhasznált források
+# Felhasznált források
 
 * A tantárgy anyaga és előadásai
 * https://pythonbasics.org/python-play-sound/
 * https://www.tutorialspoint.com/python/tk_entry.htm
 * https://classes.engineering.wustl.edu/ese205/core/index.php?title=Audio_Input_and_Output_from_USB_Microphone_%2B_Raspberry_Pi
-*
+* https://pimylifeup.com/raspberry-pi-rfid-rc522/
+* https://learn.adafruit.com/matrix-keypad?view=all
+* https://projects.raspberrypi.org/en/projects/getting-started-with-picamera/5
+* https://docs.python.org/3/library/datetime.html
+* https://realpython.com/python-send-email
 
 
 
