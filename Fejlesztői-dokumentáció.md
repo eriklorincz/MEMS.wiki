@@ -452,6 +452,13 @@ GPIO.output(12, GPIO.LOW)
 GPIO.cleanup()
 ```
 
+#Felhasznált források
+
+* A tantárgy anyaga és előadásai
+* https://pythonbasics.org/python-play-sound/
+* https://www.tutorialspoint.com/python/tk_entry.htm
+* https://classes.engineering.wustl.edu/ese205/core/index.php?title=Audio_Input_and_Output_from_USB_Microphone_%2B_Raspberry_Pi
+*
 
 
 
