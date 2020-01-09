@@ -5,6 +5,8 @@ Ebből a dokumentumból megtudhatja, hogyan kell használni.
 
 ## Belülről
 
+![2020-01-06-182528_1920x1080_scrot](https://user-images.githubusercontent.com/44705877/72071947-37060200-32ed-11ea-83ed-1b2d18e83541.png)
+
 Az **Away** gomb megnyomásával azt közöljük az eszközzel, hogy távol vagyunk. Csengetés esetén e-mailt fog küldeni a megadott címre.
 A gomb piros színűre változik és **Home **feliratú lesz. Mindig az a felirat található rajta, ami a megnyomás után aktívvá válik.
 
