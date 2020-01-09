@@ -18,12 +18,15 @@ A **Speak** gombbal tehetjük aktívvá a beltéri mikrofont, ha a külső aktí
 A **Settings** gomb a Settings menüt nyitja meg.
 Itt változtathatjuk meg a jelszót, vehetünk fel újabb RFID kártyát a listába, illetve tekinthetjük meg a kamera által készített állóképeket.
 
+![2020-01-06-182613_1920x1080_scrot](https://user-images.githubusercontent.com/44705877/72072140-995f0280-32ed-11ea-9930-05ec9d94b83a.png)
+
 Jelszóváltoztatás: Üsse be a kívánt kombinációt a számgombok segítségével, majd nyomja meg az OK gombot.
 A CLS gombbal előről kezdhetjük a bevitelt.
 
 **New ID**: Megnyomása után tartson egy kártyát az RFID szenzor elé, ezzel beszkennelheti a listába, manuális bevitel helyett.
 
 A **Data** gomb a Database menüt nyitja meg, itt a Next és Prev gombokkal váltogathatunk a képek között.
+![2020-01-06-183053_1920x1080_scrot](https://user-images.githubusercontent.com/44705877/72072155-9fed7a00-32ed-11ea-8d21-62c3095cb6e8.png)
 
 A **Quit** gombbal kiléphetünk a programból
 
