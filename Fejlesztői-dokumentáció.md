@@ -319,7 +319,7 @@ A * gomb törli pwd értékét.
 
 A B gomb meghívja checkid() függvényt ami idread() függvény segítségével ellenőrzi, hogy a beszkennelt kártya száma szerepel-e az rffile változó által hivatkozott fájlban. Ha igen meghívódik OpenDoor(). Ha nem létezik ez a fájl nem történik semmi.
 
-``python
+```python
 #check if the read id is allowed to open the door
 def checkid():
     ID = idread()
