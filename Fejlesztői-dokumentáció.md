@@ -20,6 +20,10 @@
 * Pin 13 Contact Out
 * Pin 15 Contact In
 
+![keypad](https://user-images.githubusercontent.com/44705877/72085051-eef2d980-3304-11ea-8334-f0a9c4c32d0b.jpeg)
+![rfid](https://user-images.githubusercontent.com/44705877/72085056-f1553380-3304-11ea-9fb3-8e2933f6e2f8.png)
+
+
 # A folyamat:
 Hosszú gondolkodás után fogalmazódott meg, hogy mi is legyen az elkészítendő feladat. Ezután be kellett szerezni a nem rendelkezésre álló alkatrészeket: kamera, két mikrofon, mátrix keypad, RFID reader, 3.5 inches kijelző, jumper kábelek.
 Miután ezek megérkeztek, megkezdődhetett a fejlesztés.
