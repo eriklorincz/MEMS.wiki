@@ -43,6 +43,7 @@ A munka végeztével:
 A teljes fejlesztésre jellemző, hogy az egyes alkatrészeket, kódrészleteket külön-külön teszteltem és a főprogramba már csak az általam megfelelőnek ítélt megoldások kerülhettek be.
 
 # A kód:
+Python3 nyelven, a Thonny Python IDE környezetben. 
 A fejlesztés során a forráskód 5 db külön fájlba került, ennek okait az egyes fájlok tárgylásánál részletezem.
 
 ### csengo.py
