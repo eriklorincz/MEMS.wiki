@@ -1,0 +1,38 @@
+# Rövid leírás és a használat módja az eszközhöz.
+
+Első használat előtt figyelmesen olvassa el az alábbi tájékoztatót.
+Ebből a dokumentumból megtudhatja, hogyan kell használni.
+
+## Belülről
+
+Az **Away** gomb megnyomásával azt közöljük az eszközzel, hogy távol vagyunk. Csengetés esetén e-mailt fog küldeni a megadott címre.
+A gomb piros színűre változik és **Home **feliratú lesz. Mindig az a felirat található rajta, ami a megnyomás után aktívvá válik.
+
+Az **Open** gomb nyitja az ajtó zárját, amit a példánkban egy piros LED jelképez.
+
+A **Call** gomb aktiválja a kamerát, és a külső mikrofont, így láthatjuk és hallhatjuk a kint tartózkodót.
+A **Speak** gombbal tehetjük aktívvá a beltéri mikrofont, ha a külső aktív, és fordítva.
+
+A **Settings** gomb a Settings menüt nyitja meg.
+Itt változtathatjuk meg a jelszót, vehetünk fel újabb RFID kártyát a listába, illetve tekinthetjük meg a kamera által készített állóképeket.
+
+Jelszóváltoztatás: Üsse be a kívánt kombinációt a számgombok segítségével, majd nyomja meg az OK gombot.
+A CLS gombbal előről kezdhetjük a bevitelt.
+
+**New ID**: Megnyomása után tartson egy kártyát az RFID szenzor elé, ezzel beszkennelheti a listába, manuális bevitel helyett.
+
+A **Data** gomb a Database menüt nyitja meg, itt a Next és Prev gombokkal váltogathatunk a képek között.
+
+A **Quit** gombbal kiléphetünk a programból
+
+## Kívülről:
+
+A számokkal beírhatjuk a jelszót, így nyitva a zárat.
+
+A **_*_** gombbal újrakezdhetjük a bevitelt.
+
+Az **_A_** gombbal csengethetünk.
+
+A **_B_** gomb megnyomása után RFID kártyát helyezünk a szenzor elé, így nyitva a zárat (ha a kártya szerepel az adatbázisban).
+
+Az ajtó nyitása (LED kigyulladása) után 10 másodpercig semmiképp nem zár a zár (nem alszik ki a LED), utána pedig csak akkor, ha az ajtó csukva van. 
